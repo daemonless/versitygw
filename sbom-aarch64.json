@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-27T10:54:03Z",
+  "generated": "2026-11-28T22:18:09Z",
   "image": "versitygw",
   "tags": {
     "pkg-aarch64": {
       "app_version": "1.7.0_4",
       "arch": "aarch64",
-      "generated": "2026-11-27T10:52:24Z",
+      "generated": "2026-11-28T22:16:26Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -252,7 +252,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
           },
           {
             "licenses": [
@@ -672,9 +672,9 @@
       }
     },
     "pkg-latest-aarch64": {
-      "app_version": "1.10.0_1",
+      "app_version": "1.11.0",
       "arch": "aarch64",
-      "generated": "2026-11-27T10:52:28Z",
+      "generated": "2026-11-28T22:16:30Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -942,21 +942,21 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.2"
+            "version": "2.9.3"
           },
           {
             "licenses": [
               "APACHE20"
             ],
             "name": "versitygw",
-            "version": "1.10.0_1"
+            "version": "1.11.0"
           }
         ],
         "go": [
           {
             "name": "github.com/Azure/azure-sdk-for-go/sdk/azcore",
             "purl": "",
-            "version": "v1.23.3"
+            "version": "v1.24.0"
           },
           {
             "name": "github.com/Azure/azure-sdk-for-go/sdk/azidentity",
@@ -971,7 +971,7 @@
           {
             "name": "github.com/Azure/azure-sdk-for-go/sdk/storage/azblob",
             "purl": "",
-            "version": "v1.8.2"
+            "version": "v1.8.3"
           },
           {
             "name": "github.com/Azure/azure-sdk-for-go/sdk/storage/internal",
@@ -1001,102 +1001,102 @@
           {
             "name": "github.com/aws/aws-sdk-go-v2",
             "purl": "",
-            "version": "v1.47.3"
+            "version": "v1.47.5"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream",
             "purl": "",
-            "version": "v1.7.22"
+            "version": "v1.7.25"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/config",
             "purl": "",
-            "version": "v1.33.9"
+            "version": "v1.33.13"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/credentials",
             "purl": "",
-            "version": "v1.20.9"
+            "version": "v1.20.13"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/feature/ec2/imds",
             "purl": "",
-            "version": "v1.20.3"
+            "version": "v1.20.5"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/feature/s3/transfermanager",
             "purl": "",
-            "version": "v0.4.16"
+            "version": "v0.5.2"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/internal/configsources",
             "purl": "",
-            "version": "v1.5.6"
+            "version": "v1.5.8"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/internal/endpoints/v2",
             "purl": "",
-            "version": "v2.8.6"
+            "version": "v2.8.8"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/internal/v4a",
             "purl": "",
-            "version": "v1.5.6"
+            "version": "v1.5.8"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/iam",
             "purl": "",
-            "version": "v1.64.4"
+            "version": "v1.64.6"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding",
             "purl": "",
-            "version": "v1.13.21"
+            "version": "v1.13.23"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/internal/checksum",
             "purl": "",
-            "version": "v1.11.7"
+            "version": "v1.11.9"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/internal/presigned-url",
             "purl": "",
-            "version": "v1.14.6"
+            "version": "v1.14.8"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/internal/s3shared",
             "purl": "",
-            "version": "v1.20.6"
+            "version": "v1.20.8"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/s3",
             "purl": "",
-            "version": "v1.114.3"
+            "version": "v1.114.6"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/signin",
             "purl": "",
-            "version": "v1.10.4"
+            "version": "v1.12.1"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/sso",
             "purl": "",
-            "version": "v1.38.4"
+            "version": "v1.39.1"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/ssooidc",
             "purl": "",
-            "version": "v1.43.4"
+            "version": "v1.44.1"
           },
           {
             "name": "github.com/aws/aws-sdk-go-v2/service/sts",
             "purl": "",
-            "version": "v1.51.4"
+            "version": "v1.51.6"
           },
           {
             "name": "github.com/aws/smithy-go",
             "purl": "",
-            "version": "v1.28.5"
+            "version": "v1.28.7"
           },
           {
             "name": "github.com/cespare/xxhash/v2",
@@ -1126,7 +1126,7 @@
           {
             "name": "github.com/goccy/go-json",
             "purl": "",
-            "version": "v0.11.2"
+            "version": "v0.12.0"
           },
           {
             "name": "github.com/gofiber/fiber/v3",
@@ -1136,12 +1136,12 @@
           {
             "name": "github.com/gofiber/schema",
             "purl": "",
-            "version": "v1.8.8"
+            "version": "v1.9.2"
           },
           {
             "name": "github.com/gofiber/utils/v2",
             "purl": "",
-            "version": "v2.6.2"
+            "version": "v2.6.3"
           },
           {
             "name": "github.com/golang-jwt/jwt/v5",
@@ -1171,7 +1171,7 @@
           {
             "name": "github.com/hashicorp/go-rootcerts",
             "purl": "",
-            "version": "v1.0.2"
+            "version": "v1.1.0"
           },
           {
             "name": "github.com/hashicorp/go-secure-stdlib/strutil",
@@ -1206,12 +1206,12 @@
           {
             "name": "github.com/molecule-man/go-brrr",
             "purl": "",
-            "version": "v1.3.0"
+            "version": "v1.3.1"
           },
           {
             "name": "github.com/nats-io/nats.go",
             "purl": "",
-            "version": "v1.54.0"
+            "version": "v1.55.0"
           },
           {
             "name": "github.com/nats-io/nkeys",
@@ -1251,7 +1251,7 @@
           {
             "name": "github.com/rabbitmq/amqp091-go",
             "purl": "",
-            "version": "v1.15.0"
+            "version": "v1.16.0"
           },
           {
             "name": "github.com/russross/blackfriday/v2",
@@ -1291,7 +1291,7 @@
           {
             "name": "github.com/valyala/fasthttp",
             "purl": "",
-            "version": "v1.75.0"
+            "version": "v1.77.0"
           },
           {
             "name": "github.com/versity/versitygw",
@@ -1321,7 +1321,7 @@
           {
             "name": "golang.org/x/net",
             "purl": "",
-            "version": "v0.61.0"
+            "version": "v0.62.0"
           },
           {
             "name": "golang.org/x/sync",
