@@ -18,13 +18,8 @@ Versitygw on FreeBSD.
 | **Source** | [https://github.com/versity/versitygw](https://github.com/versity/versitygw) |
 | **Website** | [https://versitygw.com/](https://versitygw.com/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` / `pkg` | **Upstream Binary**. Built from official release. | Most users — recommended. |
-| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -117,6 +112,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **Versitygw** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install versitygw
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -166,6 +169,12 @@ Open `http://<server>:7070` from another machine (the server's own browser can't
 |------|----------|-------------|
 | `7070` | TCP | Web API |
 | `7071` | TCP | Web UI |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` / `pkg` | **Upstream Binary**. Built from official release. | Most users — recommended. |
+| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 
 **Architectures:** amd64, aarch64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
