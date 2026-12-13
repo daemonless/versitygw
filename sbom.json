@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T17:48:36Z",
+  "generated": "2026-12-13T23:16:14Z",
   "image": "versitygw",
   "tags": {
     "pkg-amd64": {
@@ -691,9 +691,9 @@
       }
     },
     "pkg-latest-amd64": {
-      "app_version": "1.11.0",
+      "app_version": "1.11.0_1",
       "arch": "amd64",
-      "generated": "2026-12-11T17:48:01Z",
+      "generated": "2026-12-13T23:15:49Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -982,7 +982,7 @@
               "APACHE20"
             ],
             "name": "versitygw",
-            "version": "1.11.0"
+            "version": "1.11.0_1"
           }
         ],
         "go": [
@@ -1384,7 +1384,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.27.4"
+            "version": "v1.27.5"
           }
         ],
         "java": [],
