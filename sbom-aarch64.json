@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-12T00:30:26Z",
+  "generated": "2026-12-14T05:35:58Z",
   "image": "versitygw",
   "tags": {
     "pkg-aarch64": {
       "app_version": "1.7.0_4",
       "arch": "aarch64",
-      "generated": "2026-12-12T00:28:31Z",
+      "generated": "2026-12-14T05:34:07Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -688,7 +688,7 @@
     "pkg-latest-aarch64": {
       "app_version": "1.11.0",
       "arch": "aarch64",
-      "generated": "2026-12-12T00:28:36Z",
+      "generated": "2026-12-14T05:34:11Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
