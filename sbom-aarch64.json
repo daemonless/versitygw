@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-14T05:35:58Z",
+  "generated": "2026-12-16T12:59:45Z",
   "image": "versitygw",
   "tags": {
     "pkg-aarch64": {
-      "app_version": "1.7.0_4",
+      "app_version": "1.7.0_5",
       "arch": "aarch64",
-      "generated": "2026-12-14T05:34:07Z",
+      "generated": "2026-12-16T12:57:45Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -294,7 +294,7 @@
               "APACHE20"
             ],
             "name": "versitygw",
-            "version": "1.7.0_4"
+            "version": "1.7.0_5"
           }
         ],
         "go": [
@@ -661,7 +661,7 @@
           {
             "name": "stdlib",
             "purl": "",
-            "version": "v1.26.11"
+            "version": "v1.26.12"
           }
         ],
         "java": [],
@@ -688,7 +688,7 @@
     "pkg-latest-aarch64": {
       "app_version": "1.11.0",
       "arch": "aarch64",
-      "generated": "2026-12-14T05:34:11Z",
+      "generated": "2026-12-16T12:57:50Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
