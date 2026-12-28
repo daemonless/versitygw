@@ -11,6 +11,9 @@ x-daemonless:
   user: "bsd"
   mlock: false
   community: "Discord:https://discord.gg/Kb9tkhecZT"
+  login:
+    user: "${ROOT_ACCESS_KEY_ID:-access}"
+    password: "${ROOT_SECRET_ACCESS_KEY}"
 
   docs:
     env:
