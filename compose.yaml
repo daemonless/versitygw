@@ -3,7 +3,7 @@ name: versitygw
 x-daemonless:
   title: "Versitygw"
   icon: ":material-apps:"  # https://pictogrammers.com/library/mdi/ (material-) or https://simpleicons.org/ (simple-)
-  category: "Utilities"
+  category: "Storage & Backup"
   description: "Versitygw on FreeBSD."
   upstream_url: "https://github.com/versity/versitygw"
   web_url: "https://versitygw.com/"
